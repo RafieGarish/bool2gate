@@ -313,8 +313,9 @@ button:disabled { opacity: .52; }
   .editor-bottom { flex-wrap: wrap; row-gap: 8px; }
   .symbol-keys { gap: 5px; }
   .symbol-keys button { width: 31px; height: 31px; }
-  .editor-meta { justify-content: space-between; width: 100%; min-height: 17px; }
-  .editor-status { gap: 7px; }
+  .editor-meta { flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; width: 100%; min-height: 17px; }
+  .editor-status { flex-wrap: wrap; gap: 4px 7px; min-width: 0; }
+  .character-count { padding-left: 0; border-left: 0; }
   .canvas-frame { margin-inline: 9px; }
   .diagram-svg { padding: 8px 3px 23px; }
   .canvas-controls { inset-inline: 7px; bottom: 7px; }
